@@ -184,6 +184,22 @@ const certificates = [
     issuer: 'Sololearn',
     date: '16 October, 2026',
     image: '/certificates/JavaScript.png'
+  },
+  {
+    id: 'DICT-ITU-Py',
+    label: 'Python Certificate',
+    title: 'Python Essentials 1',
+    issuer: 'DICT-ITU DTC Initiative',
+    date: '20 March, 2026',
+    image: '/certificates/Python Essentials.png'
+  },
+  {
+    id: 'DICT-ITU-C++',
+    label: 'C++ Certificate',
+    title: 'C++ Essentials 1',
+    issuer: 'DICT-ITU DTC Initiative',
+    date: '21 March, 2026',
+    image: '/certificates/C++ Essentials.png'
   }
 ]
 
