@@ -194,7 +194,7 @@ const certificates = [
     image: '/certificates/Python Essentials.png'
   },
   {
-    id: 'DICT-ITU-C++',
+    id: 'DICT-ITU-Cpp',
     label: 'C++ Certificate',
     title: 'C++ Essentials 1',
     issuer: 'DICT-ITU DTC Initiative',
