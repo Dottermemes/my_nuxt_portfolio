@@ -194,12 +194,12 @@ const certificates = [
     image: '/certificates/Python Essentials.png'
   },
   {
-    id: 'DICT-ITU-Cpp',
+    id: 'DICT-ITU-C++',
     label: 'C++ Certificate',
     title: 'C++ Essentials 1',
     issuer: 'DICT-ITU DTC Initiative',
     date: '21 March, 2026',
-    image: '/certificates/C++ Essentials.png'
+    image: '/certificates/C-Plus2 Essentials.png'
   }
 ]
 
