@@ -37,7 +37,7 @@ const projects = [
     repoUrl: 'https://github.com/Dottermemes/student-information-management',
     repoLabel: 'GitHub Repository',
     description:
-      'A web-based system for organizing student records, enrollment details, and academic data with streamlined management workflows.'
+      'A web-based system built with PHP, Laravel, Tailwind, and SQLITE for organizing student records, enrollment details, and academic data with streamlined management workflows.'
   },
   {
     id: 'attendease-system',
@@ -55,7 +55,7 @@ const projects = [
     repoUrl: 'https://github.com/JovanRom20/student-archive-system-portal',
     repoLabel: 'GitHub Repository',
     description:
-      'A college department repository built with PHP, Laravel, Laravel Breeze, and SQLite for archiving, authenticating, and searching student theses.'
+      'A college department repository built with Java, JSP and PostgreSQL for archiving, authenticating, and searching student theses.'
   }
 ]
 </script>
