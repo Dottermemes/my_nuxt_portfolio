@@ -196,6 +196,39 @@
           Projects
         </span>
       </NuxtLink>
+
+      <NuxtLink
+        to="/contacts"
+        @click="closeMobileMenu"
+        :aria-label="isCollapsed ? 'Contacts' : undefined"
+        :class="[
+          'group relative flex items-center px-3.5 py-2.5 rounded-lg text-sm font-medium transition-colors',
+          isActive('/contacts')
+            ? 'text-blue-500 bg-slate-800/50'
+            : 'text-slate-300 hover:text-blue-400 hover:bg-slate-800/40'
+        ]"
+      >
+        <svg class="w-5 h-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+        <span
+          :class="[
+            'whitespace-nowrap transition-all duration-200',
+            isCollapsed
+              ? 'ml-3 lg:ml-0 lg:w-0 lg:opacity-0 lg:overflow-hidden lg:pointer-events-none'
+              : 'ml-3 lg:opacity-100'
+          ]"
+        >
+          Contacts
+        </span>
+        <span
+          v-if="isCollapsed"
+          aria-hidden="true"
+          class="hidden lg:block absolute left-full ml-3 top-1/2 -translate-y-1/2 px-2.5 py-1.5 rounded-md bg-slate-800 text-slate-100 text-xs font-medium border border-slate-700 shadow-lg whitespace-nowrap opacity-0 pointer-events-none group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-150 z-50"
+        >
+          Contacts
+        </span>
+      </NuxtLink>
     </nav>
   </aside>
 </template>
