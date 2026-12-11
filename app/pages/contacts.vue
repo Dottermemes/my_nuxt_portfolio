@@ -180,7 +180,7 @@ const socials = [
 ]
 
 const contactDetails = {
-  email: 'jovankrizstian.com',
+  email: 'jovankrizstian@gmail.com',
   phone: '+63 929 256 4089',
   facebook: {
     label: 'facebook.com/tortioncontortion',
