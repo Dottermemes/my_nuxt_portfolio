@@ -22,7 +22,7 @@
 const projects = [
   {
     id: 'student-information-management',
-    title: 'Student Information Management',
+    title: 'Student Information Management (WIP)',
     image: '/projects/student-info-management.png',
     repoUrl: 'https://github.com/Dottermemes/student-information-management',
     repoLabel: 'GitHub Repository'
