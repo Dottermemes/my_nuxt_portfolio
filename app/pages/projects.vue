@@ -34,6 +34,14 @@ const projects = [
     repoUrl: 'N/A',
     repoLabel: 'Coming Soon'
   }
+  ,
+  {
+    id: 'fsuu-thesis-archive',
+    title: 'Thesis Archive',
+    image: '/projects/fsuu-thesis-archive.png',
+    repoUrl: 'https://github.com/JovanRom20/student-archive-system-portal',
+    repoLabel: 'GitHub Repository'
+  }
   
 ]
 </script>
