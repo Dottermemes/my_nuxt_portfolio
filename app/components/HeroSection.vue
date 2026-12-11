@@ -13,10 +13,27 @@
       <p class="text-slate-400 text-lg mb-8 max-w-2xl leading-relaxed">
         I specialize in software engineering, relational database design, and modern web development. From optimizing low-level algorithms to deploying responsive Nuxt & Vue applications, I love translating complex problems into elegant, real-world solutions.
       </p>
-      <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
-        <NuxtLink to="/profile" class="px-8 py-3.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-medium shadow-lg shadow-blue-500/30 transition-all flex items-center justify-center gap-2">
+      <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
+        <NuxtLink
+          to="/profile"
+          class="px-6 py-3.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-medium shadow-lg shadow-blue-500/30 transition-all duration-200 inline-flex items-center justify-center gap-2"
+        >
           Explore My Profile
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+          </svg>
+        </NuxtLink>
+        <NuxtLink
+          to="/projects"
+          class="px-6 py-3.5 rounded-lg bg-slate-800/70 hover:bg-slate-800 text-slate-200 hover:text-white border border-slate-700 hover:border-blue-500/60 font-medium transition-all duration-200 inline-flex items-center justify-center"
+        >
+          View Projects
+        </NuxtLink>
+        <NuxtLink
+          to="/contacts"
+          class="px-6 py-3.5 rounded-lg bg-slate-800/70 hover:bg-slate-800 text-slate-200 hover:text-white border border-slate-700 hover:border-blue-500/60 font-medium transition-all duration-200 inline-flex items-center justify-center"
+        >
+          Contact Me
         </NuxtLink>
       </div>
     </div>

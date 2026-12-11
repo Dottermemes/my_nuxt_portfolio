@@ -13,19 +13,50 @@
         :image="project.image"
         :repo-url="project.repoUrl"
         :repo-label="project.repoLabel"
+        @select="selectedProject = project"
       />
     </div>
+
+    <ProjectModal
+      :project="selectedProject"
+      @close="selectedProject = null"
+    />
   </div>
 </template>
 
 <script setup>
+import { ref } from 'vue'
+
+const selectedProject = ref(null)
+
 const projects = [
   {
     id: 'student-information-management',
-    title: 'Student Information Management',
+    title: 'Student Information Management (WIP)',
     image: '/projects/student-info-management.png',
     repoUrl: 'https://github.com/Dottermemes/student-information-management',
-    repoLabel: 'GitHub Repository'
+    repoLabel: 'GitHub Repository',
+    description:
+      'A web-based system for organizing student records, enrollment details, and academic data with streamlined management workflows.'
+  },
+  {
+    id: 'attendease-system',
+    title: 'AttendEase (Coming soon)',
+    image: '/projects/attendease.png',
+    repoUrl: 'N/A',
+    repoLabel: 'Coming Soon',
+    description:
+      'An upcoming attendance tracking and teacher dashboard application currently in development.'
+  },
+  {
+    id: 'thesis-archive-system',
+    title: 'Thesis Archive System',
+    image: '/projects/fsuu-thesis-archive.png',
+    // Verify this matches your Thesis Archive GitHub repository URL on main
+    repoUrl: 'https://github.com/Dottermemes/fsuu-thesis-archive',
+    repoLabel: 'GitHub Repository',
+    description:
+      'A college department repository built with PHP, Laravel, Laravel Breeze, and SQLite for archiving, authenticating, and searching student theses.'
   }
 ]
 </script>
