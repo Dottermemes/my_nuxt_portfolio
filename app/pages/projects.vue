@@ -26,6 +26,14 @@ const projects = [
     image: '/projects/student-info-management.png',
     repoUrl: 'https://github.com/Dottermemes/student-information-management',
     repoLabel: 'GitHub Repository'
+  },
+  {
+    id: 'attendease-system',
+    title: 'AttendEase (Coming soon)',
+    image: '/projects/attendease.png',
+    repoUrl: 'N/A',
+    repoLabel: 'Coming Soon'
   }
+  
 ]
 </script>
