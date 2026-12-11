@@ -180,10 +180,8 @@ const socials = [
 ]
 
 const contactDetails = {
-  // TODO: Replace with your actual email address
-  email: 'your.email@example.com',
-  // TODO: Replace with your actual phone number
-  phone: '+63 900 000 0000',
+  email: 'jovankrizstian.com',
+  phone: '+63 929 256 4089',
   facebook: {
     label: 'facebook.com/tortioncontortion',
     url: 'https://www.facebook.com/tortioncontortion'
