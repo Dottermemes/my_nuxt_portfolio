@@ -43,10 +43,10 @@ const projects = [
     id: 'attendease-system',
     title: 'AttendEase (Coming soon)',
     image: '/projects/attendease.png',
-    repoUrl: 'N/A',
-    repoLabel: 'Coming Soon',
+    repoUrl: 'https://github.com/Dottermemes/attendease-system',
+    repoLabel: 'GitHub Repository',
     description:
-      'An upcoming attendance tracking and teacher dashboard application currently in development.'
+      'An attendance tracking and teacher dashboard application currently in development.'
   },
   {
     id: 'fsuu-thesis-archive',
