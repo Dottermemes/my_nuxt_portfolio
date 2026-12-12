@@ -1,7 +1,7 @@
 <template>
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <div class="mb-12">
-      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Projects</h1>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">My Projects</h1>
       <div class="h-1 w-20 bg-blue-500 rounded-full"></div>
     </div>
 
